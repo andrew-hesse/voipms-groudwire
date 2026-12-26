@@ -1,0 +1,9 @@
+assert_lefthook_installed: true
+pre-commit:
+  commands:
+    gitleaks:
+      run: gitleaks git --staged --no-banner --redact
+pre-push:
+  commands:
+    verify:
+      run: pnpm verify
