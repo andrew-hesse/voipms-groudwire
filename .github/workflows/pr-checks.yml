@@ -35,4 +35,4 @@ jobs:
   workflow-lint:
     permissions:
       contents: read
-    uses: andrew-hesse/workflows/.github/workflows/workflow-lint.yml@56fa88e309d1d58647b3eff28133b0d9b32c2856 # v4.0
+    uses: andrew-hesse/workflows/.github/workflows/workflow-lint.yml@dec8af8b738681575754771b2ed8bd0d1c40c627 # v4.3
