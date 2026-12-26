@@ -178,3 +178,6 @@ dist
 .DS_Store
 .AppleDouble
 .LSOverride
+
+.worktrees/
+.claude/worktrees/

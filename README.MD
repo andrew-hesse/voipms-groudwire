@@ -15,7 +15,7 @@ The Worker validates the Groundwire User-Agent, calls the VoIP.ms `getBalance` A
 
 ```json
 {
-	"balanceString": "CAD 12.34"
+  "balanceString": "CAD 12.34"
 }
 ```
 
@@ -85,7 +85,8 @@ pnpm typecheck
 pnpm build
 ```
 
-This project is pinned to pnpm 11 via `packageManager`.
+This project is pinned to pnpm 12 via `packageManager`.
+Run `pnpm verify` for the full gate, including Biome, type checks, tests and a dry build. Use `pnpm fix` for safe automatic fixes.
 
 ## Troubleshooting
 
