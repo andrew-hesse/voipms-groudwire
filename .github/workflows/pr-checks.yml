@@ -16,21 +16,12 @@ concurrency:
 
 jobs:
   validate:
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
     permissions:
       contents: read
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
-      - uses: pnpm/action-setup@0ebf47130e4866e96fce0953f49152a61190b271 # v6.0.9
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
-        with:
-          node-version-file: .node-version
-          package-manager-cache: false
-      - run: pnpm install --frozen-lockfile
-      - run: pnpm verify
+    uses: andrew-hesse/workflows/.github/workflows/node-ci.yml@dec8af8b738681575754771b2ed8bd0d1c40c627 # v4.3
+    with:
+      node-version-file: .node-version
+      timeout-minutes: 15
 
   workflow-lint:
     permissions:

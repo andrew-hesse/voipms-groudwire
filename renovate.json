@@ -85,6 +85,30 @@
       "groupSlug": "biome"
     },
     {
+      "description": "Review the next Node major when it reaches LTS and the CI baseline changes.",
+      "matchDatasources": ["node-version", "npm", "docker"],
+      "matchDepNames": ["node", "@types/node"],
+      "allowedVersions": "<27"
+    },
+    {
+      "matchPackageNames": ["typescript", "@types/**"],
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "TypeScript and declarations",
+      "groupSlug": "typescript"
+    },
+    {
+      "matchPackageNames": [
+        "wrangler",
+        "miniflare",
+        "workerd",
+        "@cloudflare/**",
+        "@astrojs/cloudflare"
+      ],
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "Cloudflare tooling",
+      "groupSlug": "cloudflare"
+    },
+    {
       "matchManagers": ["github-actions"],
       "matchDepTypes": ["action", "workflow"],
       "matchUpdateTypes": ["minor", "patch"],
